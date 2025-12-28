@@ -1,3 +1,7 @@
+function run
+    uv run src/main.py $argv
+end
+
 # Activate python env if any
 if test -f venv/bin/activate.fish
     source venv/bin/activate.fish
